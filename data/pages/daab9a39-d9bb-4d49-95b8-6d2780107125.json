@@ -1,0 +1,53 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "iframe",
+      "url": "https://platform.twitter.com/embed/Tweet.html?id=499871572023586816",
+      "title": "Embedded content",
+      "height": 300,
+      "allowFullscreen": false,
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "embedTitle": "tweet",
+      "description": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "tweet",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "tweet",
+  "created_at": "2026-12-07T18:40:32.778Z",
+  "created_by": "kywark",
+  "updated_at": "2026-12-07T18:40:32.778Z",
+  "updated_by": "kywark"
+}
