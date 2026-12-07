@@ -29,7 +29,12 @@
           ]
         }
       ],
-      "tags": [],
+      "tags": [
+        {
+          "category": "test",
+          "tag": "testing"
+        }
+      ],
       "uuid": "54558fc9-f0c0-4fcd-a11b-7f8ed4cd5536"
     }
   ],
