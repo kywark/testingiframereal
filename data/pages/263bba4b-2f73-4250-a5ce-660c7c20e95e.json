@@ -1,13 +1,44 @@
 {
-  "content": [],
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "uuid": "c7b4599c-5246-4c87-9719-da407719dc5d",
+      "includes": [
+        "media",
+        "annotations",
+        "description"
+      ],
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
   "created_at": "2026-12-07T18:21:28.001Z",
   "created_by": "kywark",
   "title": "dubstep internet archive",
   "slug": "dubstep-internet-archive",
-  "updated_at": "2026-12-07T18:21:28.001Z",
+  "updated_at": "2026-12-07T20:21:52.358Z",
   "updated_by": "kywark",
   "autogenerate": {
-    "enabled": true,
+    "enabled": false,
     "type": "event",
     "type_id": "c7b4599c-5246-4c87-9719-da407719dc5d"
   }
